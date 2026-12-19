@@ -28,6 +28,9 @@ Estoy en GitHub por una razón concreta: **no quiero entregar un Figma y desente
 Terminé la Carrera de Desarrollo Full Stack en CoderHouse para implementar lo que diseño, hablar con
 los devs en su idioma y saber qué es viable antes de proponerlo.
 
+Trabajo con Claude conectado a Figma para generar specs para desarrollo, variantes y controles de
+calidad más rápido.
+
 **Ahora mismo:** Diseño Multimedial en la Escuela Da Vinci
 
 ---
@@ -116,6 +119,12 @@ compara la maqueta original con el resultado implementado.
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**IA**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
 
