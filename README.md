@@ -1,35 +1,34 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Tomas Beron — Diseñador UX/UI" width="100%">
+  <img src="./assets/banner.png" alt="Tomas Beron, Product Designer UX/UI" width="100%">
 </p>
 
 <h1 align="center">Tomas Beron</h1>
-<p align="center"><strong>Diseñador UX/UI</strong> · Diseño producto digital y lo implemento</p>
+<p align="center"><strong>Product Designer UX/UI</strong> · Diseño producto digital y lo implemento</p>
 
 <p align="center">
   <a href="https://portfolio-tomas-beron.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+    <img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/tomas-beron">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
   <a href="https://behance.net/tomasberon">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
+    <img src="https://img.shields.io/badge/Behance-21262D?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
   <a href="mailto:wikipediatomitob@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
 ## Sobre mí
 
-Diseño producto digital para clientes de Estados Unidos en **Alpha Efficiency**, trabajando
-en remoto: wireframes, prototipos mobile y desktop, sistemas de diseño y sistemas de
-iconos, hasta el QA junto al equipo de desarrollo antes de cada lanzamiento.
+Desde agosto de 2025 diseño producto digital para clientes de Estados Unidos en **Alpha Efficiency**,
+como parte del equipo de diseño y en remoto: 19 clientes, wireframes, prototipos mobile y desktop,
+sistemas de diseño y sistemas de iconos, hasta el QA junto al equipo de desarrollo antes de cada lanzamiento.
 
 Estoy en GitHub por una razón concreta: **no quiero entregar un Figma y desentenderme.**
-Curso Desarrollo Full Stack para implementar lo que diseño, discutir con los devs en su
-idioma y saber qué es viable antes de proponerlo.
+Terminé la Carrera de Desarrollo Full Stack en CoderHouse para implementar lo que diseño, hablar con
+los devs en su idioma y saber qué es viable antes de proponerlo.
 
-**Ahora mismo:** Diseño Multimedial en la Escuela Da Vinci · Desarrollo Full Stack en
-CoderHouse (Backend II)
+**Ahora mismo:** Diseño Multimedial en la Escuela Da Vinci
 
 ---
 
@@ -39,17 +38,31 @@ CoderHouse (Backend II)
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/iTzTomitox/Kairo">Kairo Creative Studio</a>
+### <a href="https://github.com/iTzTomitox/FedericoVillarinoPortfolio">Federico Villarino</a>
 
-<img src="./assets/kairo.png" alt="Kairo Creative Studio" width="100%">
+<img src="./assets/federico-villarino.webp" alt="Federico Villarino" width="100%">
 
-Sitio de un estudio creativo, **diseñado en Figma y luego maquetado en código**. El README
-compara la maqueta original con el resultado implementado.
+Portfolio one page para un técnico audiovisual independiente, su primera presencia digital.
+**Diseñado en Figma y desarrollado por mí**, responsive desde 320 px.
 
-`HTML` `CSS` `JavaScript` `Figma`
-<a href="https://kairo-roan.vercel.app">Ver en vivo</a>
+`HTML` `CSS` `Figma`
+<a href="https://federico-villarino-portfolio.vercel.app">Ver en vivo</a>
 
 </td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/iTzTomitox/AppRetoma">Retomá</a>
+
+<img src="./assets/retoma.webp" alt="Retomá" width="100%">
+
+App para retomar lo que dejaste por la mitad: libros, series, películas y juegos.
+Concepto, marca y manual de marca, y la landing **maquetada desde el diseño de Figma**, sin dependencias.
+
+`HTML` `CSS` `JavaScript` `Figma`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### <a href="https://github.com/iTzTomitox/Deep-Work">Deep Work</a>
@@ -63,32 +76,17 @@ estadísticas en un solo lugar. SPA sin framework, con gráficos dibujados sobre
 <a href="https://deep-work-theta.vercel.app">Ver en vivo</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/iTzTomitox/ProjCafeteria-ReactApp">DonRamon</a>
+### <a href="https://github.com/iTzTomitox/Kairo">Kairo Creative Studio</a>
 
-<img src="./assets/cafeteria.png" alt="DonRamon" width="100%">
+<img src="./assets/kairo.png" alt="Kairo Creative Studio" width="100%">
 
-E-commerce completo en React: catálogo con filtros, carrito persistente y checkout contra
-Firestore. El diseño no estaba en la consigna; lo armé igual.
+Sitio de un estudio creativo, **diseñado en Figma y luego maquetado en código**. El README
+compara la maqueta original con el resultado implementado.
 
-`React` `Vite` `Firebase`
-<a href="https://proj-cafeteria-react-app.vercel.app">Ver en vivo</a>
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/juancruzmiguelchakal-hash/tomix-visuals">Tomix Visuals</a>
-
-<img src="./assets/tomix.png" alt="Tomix Visuals" width="100%">
-
-Sitio institucional del estudio, **en producción con clientes reales**. Trabajo en equipo:
-me ocupé del diseño aplicado, componentes de interfaz y QA.
-
-`HTML` `CSS` `JavaScript`
-<a href="https://tomixvisuals.com.ar">Ver en vivo</a>
+`HTML` `CSS` `JavaScript` `Figma`
+<a href="https://kairo-roan.vercel.app">Ver en vivo</a>
 
 </td>
 </tr>
