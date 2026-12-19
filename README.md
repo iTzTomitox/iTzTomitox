@@ -123,7 +123,7 @@ compara la maqueta original con el resultado implementado.
 **IA**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMkM2LjUgMiAyIDUuOSAyIDEwLjdjMCAyLjYgMS4zIDQuOSAzLjQgNi41TDQuNiAyMmw0LjYtMi42Yy45LjIgMS44LjMgMi44LjMgNS41IDAgMTAtMy45IDEwLTguOFMxNy41IDIgMTIgMnpNNy41IDkuM2ExLjQgMS40IDAgMSAxIDAgMi44IDEuNCAxLjQgMCAwIDEgMC0yLjh6bTQuNSAwYTEuNCAxLjQgMCAxIDEgMCAyLjggMS40IDEuNCAwIDAgMSAwLTIuOHptNC41IDBhMS40IDEuNCAwIDEgMSAwIDIuOCAxLjQgMS40IDAgMCAxIDAtMi44eiIvPjwvc3ZnPg%3D%3D&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
